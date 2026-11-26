@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="PostgREST">
+  <rect x="16" y="16" width="224" height="224" rx="45" fill="#203f52"/>
+  <path d="M88 72H76a16 16 0 0 0-16 16v24l-14 16 14 16v24a16 16 0 0 0 16 16h12m80-112h12a16 16 0 0 1 16 16v24l14 16-14 16v24a16 16 0 0 1-16 16h-12" fill="none" stroke="#d4f2fc" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+  <path d="M105 108h46m-46 20h46m-46 20h46" stroke="#72c6c3" stroke-linecap="round" stroke-width="9"/>
+</svg>
