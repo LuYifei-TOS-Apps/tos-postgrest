@@ -1,7 +1,7 @@
 {
   "id": "postgrest",
-  "recipe": "postgrest-v1",
-  "version": "16.6.0.1",
+  "recipe": "postgrest-v2",
+  "version": "16.6.0.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-postgrest#readme",
   "official": "https://github.com/PostgREST/postgrest",
@@ -13,21 +13,21 @@
       "auth": "PostgREST contributors",
       "descript": "Serve a JWT-authenticated REST API for an app-local PostgreSQL database.",
       "important": "The API listens on port 19214. See the guide for database setup and JWT credentials.",
-      "release_note": "Initial TOS package based on PostgREST 16.6 and PostgreSQL 18.7."
+      "release_note": "Run initialization as a non-root user and correct database credential mount permissions."
     },
     "zh-cn": {
       "name": "PostgREST",
       "auth": "PostgREST 贡献者",
       "descript": "通过 JWT 验证访问应用内 PostgreSQL 数据库的 REST API。",
       "important": "API 使用 19214 端口，数据库设置和 JWT 凭据见使用说明。",
-      "release_note": "基于 PostgREST 16.6 和 PostgreSQL 18.7 的首个 TOS 版本。"
+      "release_note": "以非 root 用户初始化，并修复数据库凭据的挂载权限。"
     },
     "zh-hk": {
       "name": "PostgREST",
       "auth": "PostgREST 貢獻者",
       "descript": "透過 JWT 驗證存取應用程式內 PostgreSQL 資料庫的 REST API。",
       "important": "API 使用 19214 連接埠，資料庫設定和 JWT 憑證請參閱使用說明。",
-      "release_note": "以 PostgREST 16.6 和 PostgreSQL 18.7 為基礎的首個 TOS 版本。"
+      "release_note": "以非 root 使用者初始化，並修正資料庫憑證的掛載權限。"
     }
   }
 }
